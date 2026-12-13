@@ -1,97 +1,179 @@
 <!DOCTYPE html>
 <html lang="pt-br">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Desafio</title>
-    <style>
-            :root {
-              --cor-1: #34a853;
-              --cor-2: #202124;
-              --cor-3: #ea4335;
-              --cor-4: #ff6d00;
-              --cor-5: #4285f4;
-              --cor-6: #dfe1e5;
-              --cor-7: #fbbc05;
-              --cor-8: #7b1fa2;
-              --cor-9: #70757a;
-              --cor-10: #f2f2f2;
-            }
 
-            * {
-              margin: 0;
-              padding: 0;
-              box-sizing: border-box;
-              font-family: Arial, Helvetica, sans-serif;
-            }
-            header {
-              display: flex;
-              width: 100%;
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&display=swap"
+    rel="stylesheet">
+  <title>Desafio</title>
+  <style>
+    :root {
+      --cor-1: #34a853;
+      --cor-2: #202124;
+      --cor-3: #ea4335;
+      --cor-4: #ff6d00;
+      --cor-5: #4285f4;
+      --cor-6: #dfe1e5;
+      --cor-7: #fbbc05;
+      --cor-8: #7b1fa2;
+      --cor-9: #70757a;
+      --cor-10: #f2f2f2;
+    }
 
-              justify-content: flex-end;
-            }
-            span {
-              font-size: 32px;
-            }
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Google Sans", sans-serif;
+    }
 
-            span:nth-child(1) {
-              color: var(--cor-5);
-            }
+    header {
+      display: flex;
+      width: 100%;
 
-            span:nth-child(2) {
-              color: var(--cor-3);
-            }
+      justify-content: flex-end;
+    }
 
-            span:nth-child(3) {
-              color: var(--cor-7);
-            }
+    .icone-03 {
+      margin-right: 5px;
+    }
 
-            span:nth-child(4) {
-              color: var(--cor-5);
-            }
+    span {
+      font-size: 90px;
+      font-weight: 500;
+    }
 
-            span:nth-child(5) {
-              color: var(--cor-1);
-            }
-            span:nth-child(6) { color: var(--cor-3); }
-            .input {
-              display: flex;
-              margin: 16px auto;
-              border-radius: 99px;
-              outline: 1px solid var(--cor-6);
-              width: min(90%, 584px)
-      ;
-                      justify-content: center;
-            }
-            .container {
-              margin-top: 35vh;
-              display: flex;
-              justify-content: center;
-              align-items: center;
-            }
+    span:nth-child(1) {
+      color: var(--cor-5);
+    }
 
-            body {
-              height: 100%;
-            }
-    </style>
-  </head>
-  <body>
-    <header><img class="icone-03" src="assets/icones/icone-03.svg" /><button style="background-color: var(--cor-5); color: white; border: none; padding: 8px 16px; border-radius: 40px; cursor: pointer;">Fazer login</button></header>
-    <div class="container">
-      <span>G</span>
-      <span>o</span>
+    span:nth-child(2) {
+      color: var(--cor-3);
+    }
 
-      <span>o</span>
-      <span>g</span>
-      <span>l</span>
-      <span>e</span>
+    span:nth-child(3) {
+      color: var(--cor-7);
+    }
+
+    span:nth-child(4) {
+      color: var(--cor-5);
+    }
+
+    span:nth-child(5) {
+      color: var(--cor-1);
+    }
+
+    span:nth-child(6) {
+      color: var(--cor-3);
+    }
+
+    .input {
+      display: flex;
+      margin: 16px auto;
+      border-radius: 99px;
+      border: 1px solid var(--cor-6);
+      width: min(90%, 584px);
+      height: 50px;
+      justify-content: center;
+      position: relative;
+      box-shadow: 1px 1px 3px gray;
+    }
+
+    #input{
+      border: 0;
+      position: absolute;
+      height: 49px;
+      left: 60px;
+      font-weight: 400;
+      font-size: 18px;
+      width: 420px;
+    }
+
+    #input:focus{
+      outline: none;
+    }
+
+    .source {
+      position: absolute;
+      left: 9px;
+      top: 10px;
+      width:30px;
+      height: 30px;
+    }
+
+    .icons {
+      display: inline-block;
+      position: absolute;
+      right: 20px;
+      top: 5px;
+    }
+
+    .audio {
+      padding: 5px;
+      transition: .3s;
+      background-color: transparent;
+    }
+
+    .audio:hover {
+      background-color: rgb(233, 232, 232);
+      border-radius: 50%;
+      cursor: pointer;
+      transform: scale(1.1);
+    }
+
+    .camera {
+      padding: 5px;
+      transition: .3s;
+      background-color: transparent;
+    }
+
+    .camera:hover {
+      background-color: rgb(233, 232, 232);
+      border-radius: 50%;
+      cursor: pointer;
+    }
+
+    .container {
+      margin-top: 35vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    body {
+      height: 100%;
+    }
+  </style>
+</head>
+
+<body>
+  <header style="margin-top: 5px;"><img class="icone-03" src="assets/icones/icone-03.svg" /><button
+      style="background-color: var(--cor-5); color: white; border: none; padding: 8px 16px; border-radius: 40px; cursor: pointer;">Fazer
+      login</button></header>
+  <div class="container">
+    <span>G</span>
+    <span>o</span>
+    <span>o</span>
+    <span>g</span>
+    <span>l</span>
+    <span>e</span>
+  </div>
+  <form action="#" method="POST" class="input">
+    <img src="assets/icones/icone-05.svg" class="source">
+    <input type="text" id="input" placeholder="Pergunte ao Google">
+
+    <div class="icons">
+      <img src="assets/icones/icone-02.svg" class="audio">
+      <img src="assets/icones/icone-06.svg" class="camera">
     </div>
-    <div class="input">
-      <img src="assets/icones/icone-06.svg" />
-      <input />
-      <img src="assets/icones/icone-02.svg" />
-      <img src="assets/icones/icone-05.svg" />
-    </div>
-    <footer style="font-size: 15px;padding: 15px 30px;background-color: var(--cor-10);position:fixed;bottom:0;width:100%;">Brasil</footer>
-  </body>
+  </form>
+  <footer
+    style="font-size: 15px;padding: 15px 30px;background-color: var(--cor-10);position:fixed;bottom:0;width:100%;">
+    <p style="text-align: center;font-size: 15px;">Brasil</p></footer>
+</body>
+
 </html>
